@@ -1,0 +1,1061 @@
+{
+ "n": 34764,
+ "n_weeks": 53,
+ "cv": {
+  "all 16 features": {
+   "acc": {
+    "est": 0.9428144057070533,
+    "lo": 0.9360946474696148,
+    "hi": 0.9490647303071035
+   },
+   "macro_f1": {
+    "est": 0.9428009277051904,
+    "lo": 0.9360742705101273,
+    "hi": 0.9490465849558121
+   },
+   "recall_normal": {
+    "est": 0.9307329421240363,
+    "lo": 0.9191480625723317,
+    "hi": 0.9413508968338913
+   },
+   "recall_soiling": {
+    "est": 0.9738810263490968,
+    "lo": 0.9678434698342264,
+    "hi": 0.9796176666020288
+   },
+   "recall_wiring": {
+    "est": 0.9150845702450812,
+    "lo": 0.903838185611432,
+    "hi": 0.9256600690981792
+   },
+   "recall_inverter": {
+    "est": 0.9515590841099989,
+    "lo": 0.9415186804458991,
+    "hi": 0.9603372455945276
+   }
+  },
+  "time only (hour, declination)": {
+   "acc": {
+    "est": 0.25,
+    "lo": 0.25,
+    "hi": 0.25
+   },
+   "macro_f1": {
+    "est": 0.21396891013824298,
+    "lo": 0.19935267853393687,
+    "hi": 0.22258383751570104
+   },
+   "recall_normal": {
+    "est": 0.21551029800943505,
+    "lo": 0.1432887706191564,
+    "hi": 0.2952189770411616
+   },
+   "recall_soiling": {
+    "est": 0.5471177079737659,
+    "lo": 0.441453848107336,
+    "hi": 0.6499861905178977
+   },
+   "recall_wiring": {
+    "est": 0.206420434932689,
+    "lo": 0.11033355148079055,
+    "hi": 0.31761952707501045
+   },
+   "recall_inverter": {
+    "est": 0.03095155908411,
+    "lo": 0.014442018520161375,
+    "hi": 0.05039192159889175
+   }
+  },
+  "no time features (raw + ratios + window)": {
+   "acc": {
+    "est": 0.8684271085030492,
+    "lo": 0.8537943609091685,
+    "hi": 0.8817312459986124
+   },
+   "macro_f1": {
+    "est": 0.8683090643308606,
+    "lo": 0.8536845055446903,
+    "hi": 0.8816401655898944
+   },
+   "recall_normal": {
+    "est": 0.9112875388332758,
+    "lo": 0.9005117437767319,
+    "hi": 0.9214500676242713
+   },
+   "recall_soiling": {
+    "est": 0.8193533540444138,
+    "lo": 0.7774520043275422,
+    "hi": 0.8599958385685499
+   },
+   "recall_wiring": {
+    "est": 0.774479346450351,
+    "lo": 0.7427211217655176,
+    "hi": 0.8041631603016948
+   },
+   "recall_inverter": {
+    "est": 0.968588194684156,
+    "lo": 0.9605989402330056,
+    "hi": 0.9761825457942033
+   }
+  },
+  "no clipping variables (14 features)": {
+   "acc": {
+    "est": 0.9444540329076055,
+    "lo": 0.9376718253620414,
+    "hi": 0.950586003320753
+   },
+   "macro_f1": {
+    "est": 0.9444073261059835,
+    "lo": 0.9375931458548817,
+    "hi": 0.9505742538202504
+   },
+   "recall_normal": {
+    "est": 0.9207225865838223,
+    "lo": 0.9080472859452746,
+    "hi": 0.9319915310770657
+   },
+   "recall_soiling": {
+    "est": 0.969968933379358,
+    "lo": 0.9626651519231366,
+    "hi": 0.9770375084793678
+   },
+   "recall_wiring": {
+    "est": 0.9279714647336325,
+    "lo": 0.9165807422397528,
+    "hi": 0.9386920499653719
+   },
+   "recall_inverter": {
+    "est": 0.9591531469336095,
+    "lo": 0.9505294671496075,
+    "hi": 0.9676938649154591
+   }
+  },
+  "scale-free only (ratios + time + window)": {
+   "acc": {
+    "est": 0.8291048210792774,
+    "lo": 0.8089259452857938,
+    "hi": 0.8483109592199818
+   },
+   "macro_f1": {
+    "est": 0.8292927084590175,
+    "lo": 0.8091046483209416,
+    "hi": 0.848430042711373
+   },
+   "recall_normal": {
+    "est": 0.7813830399263606,
+    "lo": 0.7505599121114035,
+    "hi": 0.8088487367528218
+   },
+   "recall_soiling": {
+    "est": 0.9353354044413761,
+    "lo": 0.9185055136608493,
+    "hi": 0.9498108553883066
+   },
+   "recall_wiring": {
+    "est": 0.7877114256127028,
+    "lo": 0.7480432999912531,
+    "hi": 0.823733564017353
+   },
+   "recall_inverter": {
+    "est": 0.8119894143366702,
+    "lo": 0.7812119955852829,
+    "hi": 0.8428116505732789
+   }
+  },
+  "raw seven variables": {
+   "acc": {
+    "est": 0.8236681624669198,
+    "lo": 0.807965041190855,
+    "hi": 0.8394709265770149
+   },
+   "macro_f1": {
+    "est": 0.8219523371119791,
+    "lo": 0.8052234472598342,
+    "hi": 0.838755647915553
+   },
+   "recall_normal": {
+    "est": 0.8978253365550569,
+    "lo": 0.885768210198892,
+    "hi": 0.909513065652557
+   },
+   "recall_soiling": {
+    "est": 0.6916350247382349,
+    "lo": 0.62234785622613,
+    "hi": 0.7562854934088505
+   },
+   "recall_wiring": {
+    "est": 0.7231618916120124,
+    "lo": 0.6897532526416418,
+    "hi": 0.7549071269136225
+   },
+   "recall_inverter": {
+    "est": 0.9820503969623748,
+    "lo": 0.9769203045581788,
+    "hi": 0.9866308666098743
+   }
+  }
+ },
+ "per_fold_sd_all": 0.0031402822315238885,
+ "transitions": {
+  "onset": {
+   "Normal->Soiling": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 3.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.8831168831168831,
+     "median_records": 1.0,
+     "p90_records": 4.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "Normal->DC wiring": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 1.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.6623376623376623,
+     "median_records": 0.0,
+     "p90_records": 7.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "Normal->Inverter": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 0.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7402597402597403,
+     "median_records": 0.0,
+     "p90_records": 10.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    }
+   },
+   "Soiling->Normal": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 1.0,
+     "p90_records": 4.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7922077922077922,
+     "median_records": 2.0,
+     "p90_records": 4.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.974025974025974,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.974025974025974,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "Soiling->DC wiring": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 0.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.6623376623376623,
+     "median_records": 0.0,
+     "p90_records": 7.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 6.0,
+     "p90_records": 6.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 6.0,
+     "p90_records": 6.0
+    }
+   },
+   "Soiling->Inverter": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 1.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7402597402597403,
+     "median_records": 0.0,
+     "p90_records": 10.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    }
+   },
+   "DC wiring->Normal": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 2.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7922077922077922,
+     "median_records": 0.0,
+     "p90_records": 3.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "DC wiring->Soiling": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 1.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.8831168831168831,
+     "median_records": 0.0,
+     "p90_records": 2.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 5.0,
+     "p90_records": 6.5
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.987012987012987,
+     "median_records": 5.0,
+     "p90_records": 6.5
+    }
+   },
+   "DC wiring->Inverter": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 0.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7402597402597403,
+     "median_records": 0.0,
+     "p90_records": 10.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 6.0
+    }
+   },
+   "Inverter->Normal": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 1.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.7922077922077922,
+     "median_records": 0.0,
+     "p90_records": 4.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.974025974025974,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.974025974025974,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "Inverter->Soiling": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 2.0,
+     "p90_records": 5.0
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.8831168831168831,
+     "median_records": 3.0,
+     "p90_records": 5.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.9090909090909091,
+     "median_records": 6.5,
+     "p90_records": 8.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.8961038961038961,
+     "median_records": 6.0,
+     "p90_records": 8.0
+    }
+   },
+   "Inverter->DC wiring": {
+    "inst_first": {
+     "n": 77,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 1.4000000000000057
+    },
+    "inst_stable": {
+     "n": 77,
+     "frac_within_day": 0.6623376623376623,
+     "median_records": 0.0,
+     "p90_records": 7.0
+    },
+    "conf_first": {
+     "n": 77,
+     "frac_within_day": 0.961038961038961,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 77,
+     "frac_within_day": 0.961038961038961,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   }
+  },
+  "outage": {
+   "Normal->Soiling": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Normal->DC wiring": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.05714285714285714,
+      "median_records": 4.5,
+      "p90_records": 4.9
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.05714285714285714,
+      "median_records": 4.5,
+      "p90_records": 4.9
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 0.0,
+      "p90_records": 4.0000000000000036
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Normal->Inverter": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.0
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.8,
+      "median_records": 1.0,
+      "p90_records": 4.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 1.0,
+      "p90_records": 3.0
+     }
+    }
+   },
+   "Soiling->Normal": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.5714285714285714,
+      "median_records": 0.0,
+      "p90_records": 1.3000000000000043
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Soiling->DC wiring": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 0.0,
+      "p90_records": 4.0000000000000036
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Soiling->Inverter": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.8,
+      "median_records": 1.0,
+      "p90_records": 4.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 1.0,
+      "p90_records": 3.0
+     }
+    }
+   },
+   "DC wiring->Normal": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 5.0,
+      "p90_records": 5.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 5.0,
+      "p90_records": 5.0
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.5714285714285714,
+      "median_records": 0.0,
+      "p90_records": 1.3000000000000043
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "DC wiring->Soiling": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "DC wiring->Inverter": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.0,
+      "median_records": null,
+      "p90_records": null
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.8,
+      "median_records": 1.0,
+      "p90_records": 4.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 1.0,
+      "p90_records": 3.0
+     }
+    }
+   },
+   "Inverter->Normal": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.05714285714285714,
+      "median_records": 4.5,
+      "p90_records": 4.9
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.05714285714285714,
+      "median_records": 4.5,
+      "p90_records": 4.9
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.5714285714285714,
+      "median_records": 0.0,
+      "p90_records": 1.3000000000000043
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Inverter->Soiling": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.0
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   },
+   "Inverter->DC wiring": {
+    "persist": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 3.0,
+      "p90_records": 3.0
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 3.0,
+      "p90_records": 3.0
+     }
+    },
+    "flush": {
+     "conf_stable": {
+      "n": 35,
+      "frac_within_day": 0.9428571428571428,
+      "median_records": 0.0,
+      "p90_records": 4.0000000000000036
+     },
+     "conf_first": {
+      "n": 35,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     }
+    }
+   }
+  },
+  "pooled": {
+   "onset_from_normal": {
+    "inst_first": {
+     "n": 231,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 2.0
+    },
+    "inst_stable": {
+     "n": 231,
+     "frac_within_day": 0.7619047619047619,
+     "median_records": 0.0,
+     "p90_records": 8.0
+    },
+    "conf_first": {
+     "n": 231,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 231,
+     "frac_within_day": 1.0,
+     "median_records": 5.0,
+     "p90_records": 7.0
+    }
+   },
+   "recovery_to_normal": {
+    "inst_first": {
+     "n": 231,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 3.0
+    },
+    "inst_stable": {
+     "n": 231,
+     "frac_within_day": 0.7922077922077922,
+     "median_records": 0.0,
+     "p90_records": 4.0
+    },
+    "conf_first": {
+     "n": 231,
+     "frac_within_day": 0.9783549783549783,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 231,
+     "frac_within_day": 0.9783549783549783,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   },
+   "fault_to_fault": {
+    "inst_first": {
+     "n": 462,
+     "frac_within_day": 1.0,
+     "median_records": 0.0,
+     "p90_records": 2.900000000000034
+    },
+    "inst_stable": {
+     "n": 462,
+     "frac_within_day": 0.7619047619047619,
+     "median_records": 0.0,
+     "p90_records": 8.0
+    },
+    "conf_first": {
+     "n": 462,
+     "frac_within_day": 0.974025974025974,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    },
+    "conf_stable": {
+     "n": 462,
+     "frac_within_day": 0.9718614718614719,
+     "median_records": 6.0,
+     "p90_records": 7.0
+    }
+   }
+  },
+  "pooled_outage": {
+   "onset_from_normal": {
+    "persist": {
+     "conf_first": {
+      "n": 105,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.8
+     },
+     "conf_stable": {
+      "n": 105,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 4.0,
+      "p90_records": 4.8
+     }
+    },
+    "flush": {
+     "conf_first": {
+      "n": 105,
+      "frac_within_day": 0.9809523809523809,
+      "median_records": 0.0,
+      "p90_records": 1.0
+     },
+     "conf_stable": {
+      "n": 105,
+      "frac_within_day": 0.9142857142857143,
+      "median_records": 0.0,
+      "p90_records": 3.0
+     }
+    }
+   },
+   "recovery_to_normal": {
+    "persist": {
+     "conf_first": {
+      "n": 105,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 5.0,
+      "p90_records": 5.0
+     },
+     "conf_stable": {
+      "n": 105,
+      "frac_within_day": 0.02857142857142857,
+      "median_records": 5.0,
+      "p90_records": 5.0
+     }
+    },
+    "flush": {
+     "conf_first": {
+      "n": 105,
+      "frac_within_day": 1.0,
+      "median_records": 0.0,
+      "p90_records": 0.0
+     },
+     "conf_stable": {
+      "n": 105,
+      "frac_within_day": 0.5714285714285714,
+      "median_records": 0.0,
+      "p90_records": 1.3000000000000043
+     }
+    }
+   },
+   "fault_to_fault": {
+    "persist": {
+     "conf_first": {
+      "n": 210,
+      "frac_within_day": 0.009523809523809525,
+      "median_records": 3.5,
+      "p90_records": 3.9
+     },
+     "conf_stable": {
+      "n": 210,
+      "frac_within_day": 0.009523809523809525,
+      "median_records": 3.5,
+      "p90_records": 3.9
+     }
+    },
+    "flush": {
+     "conf_first": {
+      "n": 210,
+      "frac_within_day": 0.9809523809523809,
+      "median_records": 0.0,
+      "p90_records": 1.0
+     },
+     "conf_stable": {
+      "n": 210,
+      "frac_within_day": 0.9142857142857143,
+      "median_records": 0.0,
+      "p90_records": 3.0
+     }
+    }
+   }
+  },
+  "false_alarms_normal_days": {
+   "days": 77,
+   "days_with_alarm": 52,
+   "alarm_events": 55,
+   "events_per_day": 0.7142857142857143,
+   "records": 1816,
+   "alarm_record_rate": 0.05561674008810573
+  }
+ },
+ "transition_setup": {
+  "days_in_holdout": 77,
+  "records_per_day_median": 24.0
+ }
+}

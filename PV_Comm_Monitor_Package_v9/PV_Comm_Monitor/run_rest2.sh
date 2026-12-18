@@ -1,0 +1,10 @@
+#!/bin/bash
+D=Solar_Fault_Dataset_SAM_Regenerated.csv
+python3 nested_eval.py $D nested_results.json
+python3 extra_eval.py $D extra_results.json
+python3 aux_eval.py $D aux_results.json
+python3 chrono_seeds.py $D chrono_seeds.json
+python3 compare_models.py $D compare_results.json
+python3 mlp_check.py $D mlp_check.json
+python3 generate_comm_csv.py $D Solar_PV_Comm_Stream_Test.csv 42
+python3 test_replay.py $D Solar_PV_Comm_Stream_Test.csv replay_results.json

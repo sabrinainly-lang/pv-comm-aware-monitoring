@@ -1,0 +1,27 @@
+{
+ "rf_blocked_final": {
+  "acc": 0.9352778736624094,
+  "macro_f1": 0.9353756265393596
+ },
+ "rf_chrono_final": 0.8611111111111112,
+ "rf_blocked_raw": {
+  "acc": 0.8525486135082269,
+  "macro_f1": 0.8527916605891824
+ },
+ "rf_chrono_raw": 0.779228855721393,
+ "hgb_default_blocked_final": {
+  "acc": 0.9553273501323208,
+  "macro_f1": 0.9553314589817699
+ },
+ "hgb_default_chrono_final": 0.904228855721393,
+ "hgb_default_blocked_raw": {
+  "acc": 0.8460188700955011,
+  "macro_f1": 0.8465159705607578
+ },
+ "hgb_default_chrono_raw": 0.753731343283582,
+ "rf_raw_random_split": {
+  "n_test": 6953,
+  "acc": 0.8635121530274702,
+  "macro_f1": 0.8637132787425731
+ }
+}

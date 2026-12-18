@@ -1,0 +1,35 @@
+{
+ "GHI reads 0 (irradiance sensor offline)": {
+  "acc_on_bad": 0.2489130677981167,
+  "acc_on_unaffected": 0.684955687578816,
+  "pred_dist_bad": [
+   0.02600176436164615,
+   0.0,
+   0.0,
+   0.9739982356383539
+  ],
+  "gate_accepts": 1.0
+ },
+ "all seven values -1 with a valid checksum": {
+  "acc_on_bad": 0.24950244545705536,
+  "acc_on_unaffected": 0.6816029314770303,
+  "pred_dist_bad": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "gate_accepts": 1.0
+ },
+ "temperature reads 100 C (stuck sensor)": {
+  "acc_on_bad": 0.38075696350876354,
+  "acc_on_unaffected": 0.9419617089160411,
+  "pred_dist_bad": [
+   0.4616355991531627,
+   0.0021539605545011463,
+   0.0,
+   0.5362104402923362
+  ],
+  "gate_accepts": 1.0
+ }
+}
